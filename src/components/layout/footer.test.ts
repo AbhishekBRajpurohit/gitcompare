@@ -20,3 +20,11 @@ it('opens the upstream Open Source resources securely in new tabs', () => {
     expect(link).toContain('rel="noopener noreferrer"');
   }
 });
+
+it('uses h2 headings for its link sections', () => {
+  const html = renderToStaticMarkup(createElement(Footer));
+
+  expect(html).toMatch(/<h2\b[^>]*>Features<\/h2>/);
+  expect(html).toMatch(/<h2\b[^>]*>Open Source<\/h2>/);
+  expect(html).not.toContain('<h4');
+});

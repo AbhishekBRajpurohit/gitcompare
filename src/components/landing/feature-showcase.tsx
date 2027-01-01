@@ -23,13 +23,13 @@ const features = [
   },
   {
     icon: <FileText className="h-6 w-6 text-amber-400" />,
-    title: 'PDF Export',
-    description: 'Download detailed summary reports containing charts and performance rankings.',
+    title: 'Report Exports',
+    description: 'Download comparison reports as PDF, Markdown or JSON files.',
   },
   {
     icon: <Share2 className="h-6 w-6 text-sky-400" />,
     title: 'Easy Sharing',
-    description: 'Share comparisons via unique URLs or copy results directly as a dynamic image.',
+    description: 'Share comparisons with others using unique URLs.',
   },
 ];
 

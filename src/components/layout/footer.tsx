@@ -26,7 +26,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider text-muted-foreground">Features</h4>
+            <h2 className="font-semibold mb-4 text-sm uppercase tracking-wider text-muted-foreground">Features</h2>
             <ul className="space-y-2">
               <li><Link href="/compare" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Profile Comparison</Link></li>
               <li><Link href="/repositories" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Repository Analysis</Link></li>
@@ -36,7 +36,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider text-muted-foreground">Open Source</h4>
+            <h2 className="font-semibold mb-4 text-sm uppercase tracking-wider text-muted-foreground">Open Source</h2>
             <ul className="space-y-2">
               <li><a href="https://github.com/Kuldeeep18/gitcompare" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition-colors">GitHub Repository</a></li>
               <li><a href="https://github.com/Kuldeeep18/gitcompare/blob/master/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Contributing Guide</a></li>
