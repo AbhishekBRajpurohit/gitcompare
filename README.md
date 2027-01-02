@@ -26,7 +26,8 @@ Built specifically for GSSoC contributors, this repository is fully ready for de
 4. **Repository Comparisons:** Inputs two repositories in `owner/repo` formats to map issue count, forks, size, and stargazers.
 5. **Leaderboard Table:** Locally saves comparisons and ranks them dynamically by developer score.
 6. **Analytics Scorecard:** Calculates a developer's score out of 100 based on contributions, consistency, and community metrics.
-7. **Report Exports:** Renders client-side downloadable PDF summary sheets.
+7. **Report Exports:** Downloads developer comparison reports as PDF, Markdown, or JSON files, generated on the client side.
+8. **Shareable URLs:** Shares comparisons through unique links that reopen the same profiles.
 
 ---
 
